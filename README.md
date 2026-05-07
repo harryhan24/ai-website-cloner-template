@@ -91,7 +91,6 @@ src/
     icons.tsx       # Extracted SVG icons
   lib/utils.ts      # cn() utility
   types/            # TypeScript interfaces
-  hooks/            # Custom React hooks
 public/
   images/           # Downloaded images from target
   videos/           # Downloaded videos from target

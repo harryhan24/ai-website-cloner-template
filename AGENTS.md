@@ -46,7 +46,6 @@ src/
   lib/
     utils.ts        # cn() utility (shadcn)
   types/            # TypeScript interfaces
-  hooks/            # Custom React hooks
 public/
   images/           # Downloaded images from target site
   videos/           # Downloaded videos from target site
